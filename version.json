@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.7.0-m7",
+  "versionCode": 16,
+  "versionName": "0.7.1-m7a",
   "apkUrl": "https://raw.githubusercontent.com/Elwar/pips-school-updates/main/pips-school.apk",
-  "sha256": "ad55612ff5333b04444b475213fa296fe164a9ef5504247caa9f8bd5160b761c",
-  "notes": "Paper tracing with mirror camera helper (stroke by stroke)"
+  "sha256": "aad4c69ba8629e40b31c176ffbb0bd67dc2f781304ea372bf903893bc229ea78",
+  "notes": "Tracing tablet shows its Wi-Fi address; helper auto-finds and connects"
 }
